@@ -1,0 +1,36 @@
+.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    background-color: #be9c79;
+    cursor: pointer;
+    color: white;
+    font-size: 1.8rem;
+    padding: .5rem 3rem;
+}
+
+
+form {
+    width: 50%;
+    flex: 1 1 20rem;
+    border: .5rem solid #be9c79;
+    padding: 2.5rem;
+    text-align: center;
+    margin: 1rem auto;
+}
+
+form h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: black;
+}
+
+form .box {
+    width: 90%;
+    padding: 1rem;
+    font-size: 1.2rem;
+    color: black;
+    border: .1rem solid black;
+    margin: 1rem auto;
+
+
+}
