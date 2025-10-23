@@ -101,7 +101,7 @@ integrative2/
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/Coffee-Shop-Reservation-Website-First-Full-Stack-project-as-a-student-.git
+git clone https://github.com/unsatisfieDg/Coffee-Shop-Reservation-Website-First-Full-Stack-project-as-a-student-.git
 cd Coffee-Shop-Reservation-Website-First-Full-Stack-project-as-a-student-
 ```
 
